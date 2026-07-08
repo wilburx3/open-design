@@ -1,0 +1,33 @@
+{
+  "candidateId": "f88245ff-52af-4e17-8b2d-102359b6c36b",
+  "projectId": "brand-ecarevault-e0f49a",
+  "runId": "eb5df3e5-a046-4de6-8fca-7c14c67110b9",
+  "conversationId": "bedf41bf-e47c-4c36-bcd7-07dfbdaacc85",
+  "provenance": {
+    "summary": "Detected from README.md, SKILL.md, ui_kits/app/README.md after a successful run.",
+    "detectedAt": 1783518435643
+  },
+  "sourceRefs": [
+    {
+      "kind": "file",
+      "value": "README.md",
+      "label": "README.md",
+      "size": 5402,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "SKILL.md",
+      "label": "SKILL.md",
+      "size": 2796,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "ui_kits/app/README.md",
+      "label": "ui_kits/app/README.md",
+      "size": 2771,
+      "copied": true
+    }
+  ]
+}
